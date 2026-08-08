@@ -59,17 +59,16 @@ function Header({ user, openAuth }) {
               width: '38px',
               height: '38px',
               borderRadius: '50%',
-              background: 'linear-gradient(135deg, var(--color-primary) 0%, #FF8F6B 100%)',
+              background: '#0B0F19',
+              border: '2px solid var(--color-primary)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              color: '#FFF',
-              fontWeight: '800',
-              fontSize: '15px',
               boxShadow: '0 4px 12px rgba(255, 111, 63, 0.3)',
-              flexShrink: 0
+              flexShrink: 0,
+              overflow: 'hidden'
             }}>
-              TA
+              <img src="/favicon.svg" alt="Travel Agency Logo" style={{ width: '24px', height: '24px' }} />
             </div>
             <span className="logo-text" style={{
               fontFamily: 'var(--font-heading)',
