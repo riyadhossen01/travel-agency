@@ -450,6 +450,10 @@ app.post('/api/newsletter', async (req, res) => {
 });
 
 // Start Server
-app.listen(PORT, () => {
-  console.log(`Express server is running on port ${PORT}`);
-});
+if (process.env.NODE_ENV !== 'production') {
+  app.listen(PORT, () => {
+    console.log(`Express server is running on port ${PORT}`);
+  });
+}
+
+export default app;
